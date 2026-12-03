@@ -128,7 +128,31 @@ As a member of a six-person development team, I was primarily responsible for de
 
 ## System Screenshots
 
-Screenshots will be added to demonstrate the main functionalities of the system.
+The following screenshots showcase the modules I was responsible for developing.
+
+### 1. User Management
+
+Allows administrators to manage user and administrator accounts through a centralised management interface.
+
+![User Management](screenshots/user-management.png)
+
+### 2. Fitness History
+
+Allows users to review previous workout activities and monitor their fitness progress.
+
+![Fitness History](screenshots/fitness-history.png)
+
+### 3. Nutrition Intake History
+
+Allows users to review their previous food intake and calorie consumption records.
+
+![Nutrition Intake History](screenshots/nutrition-history.png)
+
+### 4. User Feedback
+
+Allows users to submit feedback and suggestions regarding their experience with NutriFit.
+
+![User Feedback](screenshots/user-feedback.png)
 
 ## Local Development Environment
 

@@ -28,7 +28,7 @@ The system aims to promote healthier lifestyles by integrating workout routines,
 - **Team Size:** 6 Members
 - **Application Type:** Full-Stack Web Application
 - **Development Methodology:** Rapid Application Development (RAD)
-- **My Responsibilities:** User Management, Profile Management and User Feedback
+- **My Responsibilities:** User Management, Fitness History, Nutrition Intake History and User Feedback
 
 ## Technologies Used
 
@@ -80,7 +80,7 @@ The system aims to promote healthier lifestyles by integrating workout routines,
 
 ## My Contributions
 
-As a member of a six-person development team, I was primarily responsible for developing the user management, profile management and user feedback modules.
+As a member of a six-person development team, I was primarily responsible for developing the user management, fitness history, nutrition intake history and user feedback modules.
 
 ### User Management (Administrator)
 
@@ -90,23 +90,29 @@ As a member of a six-person development team, I was primarily responsible for de
 - Implemented administrator profile picture updates.
 - Integrated user management functionalities with the database.
 
-### User Profile Management
+### Fitness History
 
-- Designed and developed the profile update interface.
-- Implemented profile picture selection and updates.
-- Developed personal information update functionalities, including username, birthdate, weight, height and gender.
-- Implemented the password change interface.
-- Integrated profile updates with the database.
+- Designed and developed the fitness history interface.
+- Implemented the retrieval and display of users' previous fitness activities.
+- Enabled users to review their workout records and monitor their fitness progress.
+- Integrated historical fitness records with the database.
+
+### Nutrition Intake History
+
+- Designed and developed the nutrition intake history interface.
+- Implemented the retrieval and display of historical food intake records.
+- Enabled users to review their previous nutritional intake and calorie consumption.
+- Integrated nutritional records with the database.
 
 ### User Feedback
 
 - Designed and developed the user feedback interface.
 - Implemented feedback submission functionality.
-- Contributed to improving the user experience through feedback collection.
+- Enabled users to share their experiences and suggestions for system improvements.
 
 ### Team Collaboration
 
-- Collaborated with five other team members to integrate different system modules.
+- Collaborated with five other team members to integrate system modules.
 - Participated in system testing, debugging and interface improvements.
 
 ## Project Structure
